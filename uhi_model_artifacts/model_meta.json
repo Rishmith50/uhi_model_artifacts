@@ -1,0 +1,56 @@
+{
+  "features": [
+    "temperature_C",
+    "humidity_pct",
+    "traffic_density",
+    "population_density_per_km2",
+    "green_cover_pct",
+    "impervious_surface_pct",
+    "albedo",
+    "ndvi",
+    "wind_speed_ms",
+    "elevation_m",
+    "dist_water_km",
+    "building_height_m",
+    "road_density",
+    "solar_radiation_Wm2",
+    "night_light_index",
+    "uhi_score",
+    "tree_score",
+    "zone_type_enc",
+    "city_enc"
+  ],
+  "risk_classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "trees_classes": [
+    "Few (0-50/km2)",
+    "Many (150+/km2)",
+    "Moderate (50-150/km2)"
+  ],
+  "zone_classes": [
+    "Commercial",
+    "Industrial",
+    "Mixed",
+    "Park",
+    "Residential"
+  ],
+  "city_classes": [
+    "Ahmedabad",
+    "Bengaluru",
+    "Chennai",
+    "Delhi",
+    "Hyderabad",
+    "Jaipur",
+    "Kolkata",
+    "Mumbai",
+    "Pune",
+    "Surat"
+  ],
+  "best_risk_model": "Gradient Boosting",
+  "best_trees_model": "XGBoost",
+  "test_accuracy_risk": 0.936,
+  "test_f1_risk": 0.9354783862266075
+}
